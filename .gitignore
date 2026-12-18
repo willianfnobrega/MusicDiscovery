@@ -1,0 +1,9 @@
+.venv/
+data/
+.env
+__pycache__/
+.DS_Store
+*.parquet
+*.npz
+*.sqlite3
+*.gz
